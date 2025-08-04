@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hot Wheels Categories</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #2193b0, #6dd5ed);
+      color: #fff;
+      text-align: center;
+    }
+
+    .category-container {
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: #fff;
+      text-shadow: 2px 2px #000;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .category-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(5px);
+      border-radius: 20px;
+      padding: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .category-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      object-fit: cover;
+    }
+
+    .category-card p {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 1px 1px #000;
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .category-card:hover img {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="category-container">
+    <h1>Shop by Top Categories</h1>
+    <div class="categories">
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Hot_Wheels_Car_2019.jpg" alt="Collector">
+        <p>Collector</p>
+      </div>
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Hot_Wheels_Die_Cast_Car.jpg" alt="Die-Cast Vehicles">
+        <p>Die-Cast Vehicles</p>
+      </div>
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Monster_Truck_Hot_Wheels.jpg" alt="Monster Trucks">
+        <p>Monster Trucks</p>
+      </div>
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Hot_Wheels_Track_Set.jpg" alt="New Arrivals">
+        <p>New Arrivals</p>
+      </div>
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Hot_Wheels_Track_Set_Race.jpg" alt="Track Sets">
+        <p>Track Sets</p>
+      </div>
+      
+      <div class="category-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Hot_Wheels_Construction_Truck.jpg" alt="Construction">
+        <p>Construction</p>
+      </div>
+    
+    </div>
+  </div>
+
+</body>
+</html>
